@@ -1,0 +1,42 @@
+# The site is plain pre-built HTML/CSS/JS in `static/` (originally served by
+# Express in index.js). There is no compile step, so Netlify publishes the
+# folder directly.
+[build]
+  command = ""
+  publish = "static"
+
+# Mirror the custom routes that index.js defined with Express.
+[[redirects]]
+  from = "/app"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/student"
+  to = "/loader.html"
+  status = 200
+
+[[redirects]]
+  from = "/apps"
+  to = "/apps.html"
+  status = 200
+
+[[redirects]]
+  from = "/gms"
+  to = "/gms.html"
+  status = 200
+
+[[redirects]]
+  from = "/lessons"
+  to = "/agloader.html"
+  status = 200
+
+[[redirects]]
+  from = "/credits"
+  to = "/credits.html"
+  status = 200
+
+[[redirects]]
+  from = "/partners"
+  to = "/partners.html"
+  status = 200
